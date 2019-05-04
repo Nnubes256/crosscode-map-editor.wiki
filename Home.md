@@ -1,1 +1,1 @@
-Welcome to the crosscode-map-editor wiki!
+Am even allowed to do this?
